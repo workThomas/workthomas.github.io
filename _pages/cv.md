@@ -11,9 +11,11 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Electrical and Computer Engineering, Georgia Institute of Technology, 2026
+* MBA in Technology Commercialization, Georgia Institute of Technology, 2026
+* M.S. in Electrical and Computer Engineering, Georgia Institute of Technology, 2026
+* M.S.E. in Computer Engineering, Mercer University, 2018
+* B.S.E. in Computer Engineering, Mercer University, 2017
 
 Work experience
 ======
