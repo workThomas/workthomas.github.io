@@ -1,4 +1,3 @@
-
 ---
 title: "Exploring the Future of Quantum Computing"
 date: 2026-11-14
