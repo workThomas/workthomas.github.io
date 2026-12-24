@@ -1,8 +1,10 @@
 {% include base_path %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+    <div class="masthead__menu"
+     style="display: flex; align-items: center; gap: 12px;">
+      <nav id="site-nav" class="greedy-nav"
+     style="flex: 1; min-width: 0;">
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
             <a href="{{ base_path }}/">{{ site.title }}</a>
@@ -24,6 +26,22 @@
         <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <a href="https://blinq.me/HTy5uDPYZVHU?bs=db"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="
+     display: inline-block;
+     flex-shrink: 0;
+     background-color: #D55A12;
+     color: #ffffff;
+     padding: 10px 16px;
+     border-radius: 5px;
+     font-weight: 600;
+     white-space: nowrap;
+     text-decoration: none;
+   ">
+  Contact Me
+</a>
     </div>
   </div>
 </div>
