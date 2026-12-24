@@ -2,7 +2,7 @@
 title: "Exploring the Future of Quantum Computing"
 date: 2026-11-14
 permalink: /news/ibm-quantum-developer-conference/
-image: /images/news/ibm-quantum.jpg
+image: /images/ibm-qdc-26.jpg
 summary: "I attended my first IBM Quantum Developer Conference to explore emerging advancements in quantum computing. This experience marks the beginning of my journey toward quantum algorithm development and its potential engineering applications."
 tags:
   - Quantum Computing
@@ -17,7 +17,7 @@ Quantum Developer Conference, an experience that opened
 the door to new possibilities in computing, research, 
 and engineering innovation.
 
-![IBM Quantum Developer Conference]({{ '/images/news/ibm-quantum.jpg' | relative_url }})
+![IBM Quantum Developer Conference]({{ '/images/ibm-qdc-26.jpg' | relative_url }})
 
 ## Exploring New Possibilities
 
