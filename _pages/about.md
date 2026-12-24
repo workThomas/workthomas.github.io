@@ -7,7 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-Work Thomas<br>
 Hustle with Purpose. Turn Ambition into Action and Execution.
 ======
 I'm a professor and entrepreneur who leads with passion and purpose. I believe that every problem presents an opportunity to learn, innovate, and create meaningful change.
