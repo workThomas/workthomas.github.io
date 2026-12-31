@@ -4,249 +4,125 @@ layout: default
 
 <style>
 
-  #main.wt-home {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-  }
+/* =========================
+   HOMEPAGE LAYOUT
+   ========================= */
 
-  .wt-hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background: #F4F1ED;
-    color: #181818;
-    min-height: 65vh;
-    display: flex;
-    align-items: center;
-    padding: clamp(60px, 8vw, 120px)
-             clamp(24px, 5vw, 90px);
-  }
-
-  /* Grid background */
-
-  .wt-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image:
-      linear-gradient(rgba(0,0,0,0.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0,0,0,0.07) 1px, transparent 1px);
-    background-size: 60px 60px;
-    mask-image: linear-gradient(to bottom, black, transparent 85%);
-  }
-
-  .wt-hero-inner {
-    width: 100%;
-    max-width: 1440px;
-    margin: 0 auto;
-  }
-
-  .wt-name {
-    font-size: 1em;
-    font-weight: 600;
-    margin-bottom: 28px;
-    color: #59534F;
-  }
-
-  .wt-hero h1 {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: clamp(3rem, 6.8vw, 7rem);
-    font-weight: 600;
-    letter-spacing: -0.055em;
-    line-height: 1.03;
-    margin: 0 0 24px;
-    border: none;
-    color: inherit;
-  }
-
-  .wt-hero-subheading {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: clamp(1.8rem, 3.7vw, 4rem);
-    font-weight: 500;
-    letter-spacing: -0.04em;
-    line-height: 1.15;
-    color: #B43A2C;
-    margin-bottom: 30px;
-  }
-
-  .wt-hero-description {
-    max-width: 800px;
-    font-size: clamp(1rem, 1.5vw, 1.3rem);
-    line-height: 1.65;
-    color: #504D49;
-    margin-bottom: 35px;
-  }
-
-  .wt-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 24px;
-  }
-
-  .wt-primary-button {
-    display: inline-block;
-    background: #FF624F;
-    color: #181818 !important;
-    padding: 16px 26px;
-    border-radius: 50px;
-    font-weight: 600;
-    text-decoration: none !important;
-    transition: background-color 0.2s ease;
-  }
-
-  .wt-primary-button:hover {
-    background-color: #FF806F;
-  }
-
-  .wt-secondary-link {
-    color: inherit !important;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 5px;
-  }
-
-  .wt-home-content {
-    max-width: 1300px;
-    margin: 0 auto;
-    padding: 45px clamp(20px, 5vw, 60px);
-  }
-
-  /* Dark mode */
-
-  html[data-theme="dark"] .wt-hero {
-    background: #202020;
-    color: #F4F1ED;
-  }
-
-  html[data-theme="dark"] .wt-hero::before {
-    background-image:
-      linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
-  }
-
-  html[data-theme="dark"] .wt-name,
-  html[data-theme="dark"] .wt-hero-description {
-    color: #D0CCC8;
-  }
-
-  html[data-theme="dark"] .wt-hero-subheading {
-    color: #FF806F;
-  }
-
-  /* Mobile responsiveness */
-
-  @media (max-width: 600px) {
-
-    .wt-hero {
-      min-height: auto;
-      padding-top: 65px;
-      padding-bottom: 65px;
-    }
-
-    .wt-actions {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-  }
-
-  /* Unified navigation and hero background */
-
-html:has(.wt-home) {
-  --wt-background: #F4F1ED;
-  --wt-grid: rgba(0, 0, 0, 0.07);
-}
-
-html:has(.wt-home) .masthead,
-.wt-home .wt-hero {
-  background-color: var(--wt-background);
-
-  background-image:
-    linear-gradient(
-      to bottom,
-      transparent,
-      var(--wt-background) 85%
-    ),
-    linear-gradient(
-      var(--wt-grid) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      90deg,
-      var(--wt-grid) 1px,
-      transparent 1px
-    );
-
-  background-size:
-    100% 100vh,
-    60px 60px,
-    60px 60px;
-
-  background-position: center top;
-  background-attachment: fixed;
-  background-repeat: no-repeat, repeat, repeat;
-}
-
-/* Remove solid backgrounds inside the menu */
-
-html:has(.wt-home) .masthead__inner-wrap,
-html:has(.wt-home) .masthead__menu,
-html:has(.wt-home) .greedy-nav,
-html:has(.wt-home) .visible-links {
+#main.wt-home {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
   background: transparent !important;
 }
 
-/* Remove the dividing line below the menu */
+/* =========================
+   HERO SECTION
+   ========================= */
 
-html:has(.wt-home) .masthead {
-  border-bottom: none;
-  box-shadow: none;
+.wt-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: transparent !important;
+  color: #181818;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  padding: clamp(60px, 8vw, 120px)
+           clamp(24px, 5vw, 90px);
 }
-
-/* Disable the previous independent hero grid */
 
 .wt-home .wt-hero::before {
   display: none;
 }
 
-/* Dark mode */
-
-html[data-theme="dark"]:has(.wt-home) {
-  --wt-background: #202020;
-  --wt-grid: rgba(255, 255, 255, 0.08);
+.wt-hero-inner {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
-/* Remove white navigation menu background */
-html:has(.wt-home) #site-nav,
-html:has(.wt-home) #site-nav .visible-links,
-html:has(.wt-home) #site-nav .visible-links li,
-html:has(.wt-home) #site-nav .visible-links li a,
-html:has(.wt-home) #theme-toggle,
-html:has(.wt-home) #theme-toggle button {
+.wt-name {
+  font-size: 1em;
+  font-weight: 600;
+  margin-bottom: 28px;
+  color: #59534F;
+}
+
+.wt-hero h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(3rem, 6.8vw, 7rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  margin: 0 0 24px;
+  border: none;
+  color: inherit;
+}
+
+.wt-hero-subheading {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(1.8rem, 3.7vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  color: #B43A2C;
+  margin-bottom: 30px;
+}
+
+.wt-hero-description {
+  max-width: 800px;
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  line-height: 1.65;
+  color: #504D49;
+  margin-bottom: 35px;
+}
+
+/* =========================
+   HERO BUTTONS
+   ========================= */
+
+.wt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.wt-primary-button {
+  display: inline-block;
+  background: #FF624F;
+  color: #181818 !important;
+  padding: 16px 26px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.wt-primary-button:hover {
+  background-color: #FF806F;
+}
+
+.wt-secondary-link {
+  color: inherit !important;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* =========================
+   HOMEPAGE CONTENT
+   ========================= */
+
+.wt-home-content {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 45px clamp(20px, 5vw, 60px);
   background: transparent !important;
-  background-color: transparent !important;
-  box-shadow: none !important;
 }
 
-/* Consistent homepage background */
-html:has(.wt-home),
-html:has(.wt-home) body,
-#main.wt-home,
-.wt-home .wt-home-content {
-  background-color: var(--wt-background) !important;
-}
-
-/* Match the homepage footer */
-html:has(.wt-home) .page__footer {
-  background-color: var(--wt-background) !important;
-}
- 
 /* =========================
    PROFESSIONAL EXPERTISE
    ========================= */
@@ -345,7 +221,35 @@ html:has(.wt-home) .page__footer {
   color: #625F5B;
 }
 
-/* Tablet responsiveness */
+/* =========================
+   DARK MODE
+   ========================= */
+
+html[data-theme="dark"] .wt-hero {
+  color: #F4F1ED;
+}
+
+html[data-theme="dark"] .wt-name,
+html[data-theme="dark"] .wt-hero-description {
+  color: #D0CCC8;
+}
+
+html[data-theme="dark"] .wt-hero-subheading {
+  color: #FF806F;
+}
+
+html[data-theme="dark"] .wt-expertise-card {
+  background-color: #2C2C2C;
+  color: #F4F1ED;
+}
+
+html[data-theme="dark"] .wt-expertise-card p {
+  color: #C4C4C4;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+   ========================= */
 
 @media (max-width: 1024px) {
 
@@ -361,9 +265,23 @@ html:has(.wt-home) .page__footer {
 
 }
 
-/* Mobile responsiveness */
+/* =========================
+   MOBILE RESPONSIVENESS
+   ========================= */
 
 @media (max-width: 600px) {
+
+  .wt-hero {
+    min-height: auto;
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .wt-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
 
   .wt-expertise {
     padding: 40px 0;
@@ -380,33 +298,11 @@ html:has(.wt-home) .page__footer {
 
 }
 
-/* Dark mode */
-
-html[data-theme="dark"] .wt-expertise-card {
-  background-color: #2C2C2C;
-  color: #F4F1ED;
-}
-
-html[data-theme="dark"] .wt-expertise-card p {
-  color: #C4C4C4;
-}
-
-/* Navigation scroll transition */
-
-html:has(.wt-home) .masthead {
-  transition: background-color 0.3s ease,
-              box-shadow 0.3s ease;
-}
-
-/* Solid navigation background when scrolling */
-
-html:has(.wt-home) .masthead.is-scrolled {
-  background-color: var(--wt-background) !important;
-  background-image: none !important;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-}
-
 </style>
+
+<!-- =========================
+     HOMEPAGE HERO
+     ========================= -->
 
 <main id="main" class="wt-home">
 
@@ -454,28 +350,10 @@ html:has(.wt-home) .masthead.is-scrolled {
 
   </section>
 
+  <!-- Remaining homepage content -->
+
   <div class="wt-home-content">
     {{ content }}
   </div>
-
-<script>
-  function updateNavigation() {
-    const masthead = document.querySelector('.masthead');
-
-    if (masthead) {
-      masthead.classList.toggle(
-        'is-scrolled',
-        window.scrollY > 10
-      );
-    }
-  }
-
-  window.addEventListener('scroll', updateNavigation, {
-    passive: true
-  });
-
-  window.addEventListener('DOMContentLoaded', updateNavigation);
-  window.addEventListener('pageshow', updateNavigation);
-</script>
 
 </main>

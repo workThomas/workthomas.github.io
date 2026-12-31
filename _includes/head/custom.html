@@ -22,4 +22,129 @@
 <link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+<style>
+
+/* =========================
+   WORK THOMAS GLOBAL THEME
+   ========================= */
+
+html {
+  --wt-background: #F4F1ED;
+  --wt-grid: rgba(0, 0, 0, 0.07);
+}
+
+/* Dark mode colors */
+
+html[data-theme="dark"] {
+  --wt-background: #202020;
+  --wt-grid: rgba(255, 255, 255, 0.08);
+}
+
+/* Global page background */
+
+html,
+body {
+  background-color: var(--wt-background);
+}
+
+body {
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent,
+      var(--wt-background) 80vh
+    ),
+    linear-gradient(
+      var(--wt-grid) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      var(--wt-grid) 1px,
+      transparent 1px
+    );
+
+  background-size:
+    100% 100%,
+    60px 60px,
+    60px 60px;
+
+  background-position: center top;
+  background-repeat: no-repeat, repeat, repeat;
+  background-attachment: scroll;
+}
+
+/* Allow mesh to show through page containers */
+
+#main,
+.page,
+.archive,
+.page__content,
+.wt-home,
+.wt-hero,
+.wt-home-content {
+  background-color: transparent !important;
+}
+
+/* Navigation background */
+
+.masthead {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-bottom: none;
+  box-shadow: none;
+
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Transparent navigation containers */
+
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .visible-links li,
+#theme-toggle,
+#theme-toggle button {
+  background-color: transparent !important;
+}
+
+/* Solid navigation when scrolling */
+
+.masthead.is-scrolled {
+  background-color: var(--wt-background) !important;
+  background-image: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Consistent footer background */
+
+.page__footer {
+  background-color: var(--wt-background) !important;
+}
+
+</style>
+
+<script>
+  function updateNavigation() {
+    const masthead = document.querySelector('.masthead');
+
+    if (masthead) {
+      masthead.classList.toggle(
+        'is-scrolled',
+        window.scrollY > 10
+      );
+    }
+  }
+
+  window.addEventListener('scroll', updateNavigation, {
+    passive: true
+  });
+
+  window.addEventListener('DOMContentLoaded', updateNavigation);
+  window.addEventListener('pageshow', updateNavigation);
+</script>
+
 <!-- end custom head snippets -->
