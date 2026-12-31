@@ -247,6 +247,165 @@ html:has(.wt-home) .page__footer {
   background-color: var(--wt-background) !important;
 }
  
+/* =========================
+   PROFESSIONAL EXPERTISE
+   ========================= */
+
+.wt-expertise {
+  padding: 70px 0;
+  background-color: var(--wt-background);
+}
+
+/* Section header */
+
+.wt-expertise-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 45px;
+}
+
+.wt-expertise-header h2 {
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  margin: 0;
+  border: none;
+}
+
+.wt-expertise-header p {
+  max-width: 380px;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  opacity: 0.75;
+}
+
+/* Four-column card layout */
+
+.wt-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Individual cards */
+
+.wt-expertise-card {
+  background-color: #E8E3DD;
+  color: #181818;
+  padding: 28px;
+  border-radius: 18px;
+  min-height: 290px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.wt-expertise-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Card icons */
+
+.wt-expertise-card i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: #FF624E;
+  color: #181818;
+  font-size: 22px;
+  margin-bottom: 28px;
+}
+
+/* Card titles */
+
+.wt-expertise-card h3 {
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 20px;
+  border: none;
+}
+
+/* Card descriptions */
+
+.wt-expertise-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: auto 0 0;
+  color: #625F5B;
+}
+
+/* Tablet responsiveness */
+
+@media (max-width: 1024px) {
+
+  .wt-expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wt-expertise-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+  .wt-expertise {
+    padding: 40px 0;
+  }
+
+  .wt-expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wt-expertise-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .wt-expertise-card {
+  background-color: #2C2C2C;
+  color: #F4F1ED;
+}
+
+html[data-theme="dark"] .wt-expertise-card p {
+  color: #C4C4C4;
+}
+
+/* Navigation scroll transition */
+
+html:has(.wt-home) .masthead {
+  transition: background-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Solid navigation background when scrolling */
+
+html:has(.wt-home) .masthead.is-scrolled {
+  background-color: var(--wt-background) !important;
+  background-image: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
 </style>
 
 <main id="main" class="wt-home">
@@ -298,5 +457,25 @@ html:has(.wt-home) .page__footer {
   <div class="wt-home-content">
     {{ content }}
   </div>
+
+<script>
+  function updateNavigation() {
+    const masthead = document.querySelector('.masthead');
+
+    if (masthead) {
+      masthead.classList.toggle(
+        'is-scrolled',
+        window.scrollY > 10
+      );
+    }
+  }
+
+  window.addEventListener('scroll', updateNavigation, {
+    passive: true
+  });
+
+  window.addEventListener('DOMContentLoaded', updateNavigation);
+  window.addEventListener('pageshow', updateNavigation);
+</script>
 
 </main>

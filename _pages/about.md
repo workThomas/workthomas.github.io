@@ -8,108 +8,58 @@ redirect_from:
   - /about.html
 ---
 
-Hustle with Purpose. Turn Ambition into Action and Execution.
-======
-I'm a professor and entrepreneur who leads with passion and purpose. I bring over a decade of combined engineering experience across software engineering and power systems engineering. Today, I lead Marsan & Co. and advise three pre-seed technology founders on turning innovative ideas into commercially viable ventures.
+<section class="wt-expertise">
 
-I created this platform to be a one-stop resource for clients, aspiring engineers, entrepreneurs, and lifelong learners. Whether you're here to learn something new, explore an idea, solve a challenging problem, or build something meaningful, you're in the right place.
+  <div class="wt-expertise-header">
+    <h2>What I Bring to the Table.</h2>
 
-<!-- Impact at a Glance Section -->
-
-<section style="margin: 40px 0;">
-
-  <h2 style="
-    text-align: center;
-    font-size: 1.8em;
-    margin-bottom: 30px;
-  ">
-    Impact at a Glance
-  </h2>
-
-  <div style="
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
-    gap: 18px;
-  ">
-
-    <!-- Card 1: Engineering Experience -->
-
-  <div style="
-    background: rgba(128, 128, 128, 0.06);
-    border-top: 5px solid #FF624F;
-    border-radius: 10px;
-    padding: 25px 15px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
-  ">
-
-  <div style="font-size: 2.8em; font-weight: 800;">
-      10+
-    </div>
-
-  <h3 style="margin: 10px 0 20px;">
-      Years of Experience
-    </h3>
-
-  <p style="font-size: 0.95em; margin: 0;">
-      Combined experience in engineering,
-      technology, and innovation.
+    <p>
+      Technical expertise, strategic thinking, and entrepreneurial
+      execution across engineering and business.
     </p>
+  </div>
+
+  <div class="wt-expertise-grid">
+
+    <article class="wt-expertise-card">
+      <i class="fas fa-code" aria-hidden="true"></i>
+      <h3>Software Engineering.</h3>
+      <p>
+        Designing and developing software solutions that solve
+        complex technical and business problems.
+      </p>
+    </article>
+
+    <article class="wt-expertise-card">
+      <i class="fas fa-bolt" aria-hidden="true"></i>
+      <h3>Power Systems Engineering.</h3>
+      <p>
+        Engineering reliable, intelligent, and decentralized
+        energy systems for the evolving power grid.
+      </p>
+    </article>
+
+    <article class="wt-expertise-card">
+      <i class="fas fa-compass" aria-hidden="true"></i>
+      <h3>Technology Strategy.</h3>
+      <p>
+        Connecting technical capabilities with business
+        objectives, innovation, and strategic decision-making.
+      </p>
+    </article>
+
+    <article class="wt-expertise-card">
+      <i class="fas fa-chart-line" aria-hidden="true"></i>
+      <h3>Venture Development.</h3>
+      <p>
+        Advising early-stage technology founders on strategy,
+        technical direction, and execution.
+      </p>
+    </article>
 
   </div>
 
-  <!-- Card 2: Founders Advised -->
-
-  <div style="
-    background: rgba(128, 128, 128, 0.06);
-    border-top: 5px solid #FF624F;
-    border-radius: 10px;
-    padding: 25px 15px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
-  ">
-
-    <div style="font-size: 2.8em; font-weight: 800;">
-      3
-    </div>
-
-  <h3 style="margin: 10px 0 20px;">
-        Technology Founders
-  </h3>
-
-  <p style="font-size: 0.95em; margin: 0;">
-        Advising pre-seed ventures on strategy
-        and commercialization.
-   </p>
-
-  </div>
-
-  <!-- Card 3: Engineering Disciplines -->
-
-  <div style="
-      background: rgba(128, 128, 128, 0.06);
-      border-top: 5px solid #FF624F;
-      border-radius: 10px;
-      padding: 25px 15px;
-      text-align: center;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
-  ">
-
-   <div style="font-size: 2.8em; font-weight: 800;">
-        2
-  </div>
-
-   <h3 style="margin: 10px 0 20px;">
-        Engineering Disciplines
-   </h3>
-
-  <p style="font-size: 0.95em; margin: 0;">
-        Expertise spanning software engineering
-        and power systems.
-  </p>
-   </div>
-  </div>
-</section>
+</section>s
 
 
 
