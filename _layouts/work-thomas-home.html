@@ -221,6 +221,18 @@ html[data-theme="dark"]:has(.wt-home) {
   --wt-background: #202020;
   --wt-grid: rgba(255, 255, 255, 0.08);
 }
+
+/* Remove white navigation menu background */
+html:has(.wt-home) #site-nav,
+html:has(.wt-home) #site-nav .visible-links,
+html:has(.wt-home) #site-nav .visible-links li,
+html:has(.wt-home) #site-nav .visible-links li a,
+html:has(.wt-home) #theme-toggle,
+html:has(.wt-home) #theme-toggle button {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
   
 </style>
 
