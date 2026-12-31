@@ -298,6 +298,137 @@ html[data-theme="dark"] .wt-expertise-card p {
 
 }
 
+/* =========================
+   TWO-COLUMN HERO LAYOUT
+   ========================= */
+
+.wt-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr)
+                         minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 80px);
+}
+
+.wt-hero-copy {
+  min-width: 0;
+}
+
+/* =========================
+   PROFESSIONAL PORTRAIT
+   ========================= */
+
+.wt-hero-portrait {
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 14px;
+
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  border-radius: 26px;
+
+   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Portrait photograph */
+
+.wt-hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 16px;
+}
+
+/* Portrait caption */
+
+.wt-portrait-caption {
+  padding: 20px 8px 10px;
+  text-align: left;
+  color: #181818;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.wt-portrait-caption::before {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 4px;
+  border-radius: 4px;
+  background-color: #FF624F;
+  margin-bottom: 12px;
+}
+
+/* Subtle floating effect */
+
+@media (hover: hover) {
+  .wt-hero-portrait:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+      12px 18px 0 #E0D8CF,
+      0 32px 60px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Desktop heading adjustment */
+
+@media (min-width: 901px) {
+  .wt-hero h1 {
+    font-size: clamp(3rem, 5.4vw, 6rem);
+  }
+}
+
+/* Tablet and mobile layout */
+
+@media (max-width: 900px) {
+
+  .wt-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .wt-hero-portrait {
+    max-width: 380px;
+  }
+
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .wt-hero-portrait {
+  background-color: #2C2C2C;
+
+  box-shadow:
+    12px 12px 0 #383838,
+    0 24px 48px rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme="dark"] .wt-portrait-caption {
+  color: #F4F1ED;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .wt-hero-portrait {
+    transition: none;
+  }
+
+  .wt-hero-portrait:hover {
+    transform: none;
+  }
+}
+
 </style>
 
 <!-- =========================
@@ -308,7 +439,11 @@ html[data-theme="dark"] .wt-expertise-card p {
 
   <section class="wt-hero">
 
-    <div class="wt-hero-inner">
+  <div class="wt-hero-inner">
+
+    <!-- Left column: Existing hero content -->
+
+    <div class="wt-hero-copy">
 
       <div class="wt-name">
         La'Darius Thomas, Ph.D., MBA
@@ -347,6 +482,25 @@ html[data-theme="dark"] .wt-expertise-card p {
       </div>
 
     </div>
+
+    <!-- Right column: Professional portrait -->
+
+    <figure class="wt-hero-portrait">
+
+      <img
+        src="{{ '/images/hero-portrait.jpg' | relative_url }}"
+        alt="Professional portrait of La'Darius Thomas"
+        width="1200"
+        height="1500"
+        fetchpriority="high">
+
+      <figcaption class="wt-portrait-caption">
+        Professor &amp; Entrepreneur
+      </figcaption>
+
+    </figure>
+
+  </div>
 
   </section>
 

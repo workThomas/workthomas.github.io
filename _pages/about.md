@@ -59,7 +59,7 @@ redirect_from:
 
   </div>
 
-</section>s
+</section>
 
 
 
