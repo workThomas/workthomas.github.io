@@ -233,7 +233,20 @@ html:has(.wt-home) #theme-toggle button {
   background-color: transparent !important;
   box-shadow: none !important;
 }
-  
+
+/* Consistent homepage background */
+html:has(.wt-home),
+html:has(.wt-home) body,
+#main.wt-home,
+.wt-home .wt-home-content {
+  background-color: var(--wt-background) !important;
+}
+
+/* Match the homepage footer */
+html:has(.wt-home) .page__footer {
+  background-color: var(--wt-background) !important;
+}
+ 
 </style>
 
 <main id="main" class="wt-home">
