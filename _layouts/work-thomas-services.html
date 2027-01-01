@@ -1,0 +1,564 @@
+---
+layout: default
+---
+
+<style>
+
+/* SERVICES PAGE */
+
+#main.wt-services {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wts-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 5vw, 90px);
+}
+
+.wts-section {
+  padding: 90px 0;
+}
+
+.wt-services h2 {
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  border: none;
+  margin: 0 0 24px;
+}
+
+/* HERO */
+
+.wts-hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  padding: 90px 0;
+}
+
+.wts-hero h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(3rem, 7vw, 7rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  margin: 0 0 28px;
+}
+
+.wts-subheading {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  color: #B43A2C;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.wts-description {
+  max-width: 800px;
+  font-size: 20px;
+  line-height: 1.65;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.wts-button {
+  display: inline-block;
+  background: #FF624F;
+  color: #181818 !important;
+  padding: 16px 26px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.wts-button:hover {
+  background-color: #FF806F;
+}
+
+/* ENERGY MANAGEMENT */
+
+#energy-management {
+  background-color: var(--wt-background);
+  scroll-margin-top: 100px;
+}
+
+.wts-feature-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 30px 0;
+}
+
+.wts-energy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.wts-energy-card {
+  background: #E8E3DD;
+  border-radius: 16px;
+  padding: 28px;
+  color: #181818;
+}
+
+.wts-energy-card i {
+  color: #B43A2C;
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.wts-energy-card h3 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin: 0 0 14px;
+}
+
+.wts-energy-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  color: #625F5B;
+}
+
+/* MARSAN — DARK SECTIONS */
+
+.wts-dark {
+  background-color: #1B1B1B;
+  color: #F4F1ED;
+}
+
+.wts-dark h2,
+.wts-dark h3 {
+  color: #F4F1ED;
+}
+
+.wts-dark p {
+  color: #C5C5C5;
+}
+
+.wts-dark .wts-subheading {
+  color: #FF806F;
+}
+
+.wts-logo {
+  max-width: 240px;
+  max-height: 140px;
+  object-fit: contain;
+  margin-bottom: 35px;
+  background: #F4F1ED;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.wts-consulting-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 35px 0;
+}
+
+.wts-consulting-card {
+  background-color: #292929;
+  border: 1px solid #383838;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.wts-consulting-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.wts-card-content {
+  padding: 30px;
+}
+
+.wts-card-content h3 {
+  font-size: 30px;
+  margin: 0 0 18px;
+}
+
+.wts-card-content ul {
+  padding-left: 20px;
+  color: #C5C5C5;
+  line-height: 1.8;
+}
+
+/* TESTIMONIALS */
+
+.wts-testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(min(100%, 320px), 1fr)
+  );
+  gap: 24px;
+}
+
+.wts-testimonial {
+  background: #292929;
+  border: 1px solid #383838;
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.wts-quote {
+  font-size: 65px;
+  color: #FF624F;
+  line-height: 1;
+}
+
+.wts-testimonial blockquote {
+  border: none;
+  margin: 12px 0 25px;
+  padding: 0;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #F4F1ED;
+}
+
+.wts-client-name {
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.wts-client-title {
+  font-size: 14px;
+  color: #BBBBBB;
+}
+
+/* FAQ SECTION */
+
+.wts-faq {
+  border-top: 1px solid #383838;
+}
+
+.wts-faq h2 {
+  max-width: 900px;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] .wts-energy-card {
+  background: #2C2C2C;
+  color: #F4F1ED;
+}
+
+html[data-theme="dark"] .wts-energy-card p {
+  color: #C5C5C5;
+}
+
+html[data-theme="dark"] .wts-subheading,
+html[data-theme="dark"] .wts-energy-card i {
+  color: #FF806F;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .wts-energy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wts-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .wts-energy-grid,
+  .wts-consulting-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wts-hero {
+    min-height: auto;
+    padding: 65px 0;
+  }
+
+  .wts-description {
+    font-size: 17px;
+  }
+}
+
+</style>
+
+<main id="main" class="wt-services">
+
+  <!-- HERO -->
+
+  <section class="wts-hero">
+    <div class="wts-container">
+
+      <h1>Engineering Solutions.<br>
+          Delivering Results.</h1>
+
+      <div class="wts-subheading">
+        Technical expertise meets business strategy.
+      </div>
+
+      <p class="wts-description">
+        Helping organizations solve complex technical
+        challenges, optimize operations, and turn ambitious
+        ideas into actionable solutions.
+      </p>
+
+      <a class="wts-button" href="#energy-management">
+        Explore My Capabilities &darr;
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ENERGY MANAGEMENT -->
+
+  <section id="energy-management" class="wts-section">
+    <div class="wts-container">
+
+      <h2>Energy Management &amp; Optimization.</h2>
+
+      <p class="wts-description">
+        Combining engineering expertise and business strategy
+        to help organizations understand energy consumption,
+        improve operational efficiency, and evaluate
+        opportunities for cost reduction.
+      </p>
+
+      {% if page.energy_image and page.energy_image != "" %}
+      <img class="wts-feature-image"
+           src="{{ page.energy_image | relative_url }}"
+           alt="Energy management and electrical infrastructure">
+      {% endif %}
+
+      {% if page.cem_certified == true %}
+      <p><strong>Certified Energy Manager (CEM®)</strong></p>
+      {% endif %}
+
+      <div class="wts-energy-grid">
+
+        <article class="wts-energy-card">
+          <i class="fas fa-clipboard-check"></i>
+          <h3>Energy Assessments</h3>
+          <p>Evaluate consumption and identify energy
+             performance improvement opportunities.</p>
+        </article>
+
+        <article class="wts-energy-card">
+          <i class="fas fa-chart-bar"></i>
+          <h3>Energy Benchmarking</h3>
+          <p>Establish energy baselines and evaluate
+             operational performance.</p>
+        </article>
+
+        <article class="wts-energy-card">
+          <i class="fas fa-calculator"></i>
+          <h3>Energy Cost Analysis</h3>
+          <p>Evaluate potential savings, financial feasibility,
+             and investment opportunities.</p>
+        </article>
+
+        <article class="wts-energy-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Energy Efficiency</h3>
+          <p>Identify opportunities to optimize energy use
+             and reduce operational waste.</p>
+        </article>
+
+        <article class="wts-energy-card">
+          <i class="fas fa-cogs"></i>
+          <h3>Energy Management Strategy</h3>
+          <p>Develop actionable strategies for improving
+             organizational energy performance.</p>
+        </article>
+
+        <article class="wts-energy-card">
+          <i class="fas fa-chart-line"></i>
+          <h3>Measurement &amp; Verification</h3>
+          <p>Develop approaches to evaluate energy
+             performance and measure improvement.</p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIGHT TO DARK TRANSITION -->
+
+  <div class="wts-dark">
+
+    <!-- MARSAN & CO. -->
+
+    <section class="wts-section">
+      <div class="wts-container">
+
+        {% if page.marsan_logo and page.marsan_logo != "" %}
+        <img class="wts-logo"
+             src="{{ page.marsan_logo | relative_url }}"
+             alt="Marsan and Company logo">
+        {% endif %}
+
+        <h2>Marsan &amp; Co.</h2>
+
+        <div class="wts-subheading">
+          Engineering. Technology. Strategy.
+        </div>
+
+        <p class="wts-description">
+          Marsan &amp; Co. is the consulting arm of my
+          professional ecosystem, connecting technical
+          expertise with strategic business execution.
+          Through Marsan Technology, we bring engineering
+          and technology capabilities together to address
+          complex organizational challenges.
+        </p>
+
+        <h2>Marsan Technology.</h2>
+
+        <div class="wts-consulting-grid">
+
+          <article class="wts-consulting-card">
+
+            {% if page.technology_image and page.technology_image != "" %}
+            <img src="{{ page.technology_image | relative_url }}"
+                 alt="Software and technology engineering">
+            {% endif %}
+
+            <div class="wts-card-content">
+
+              <h3>Technology Consulting</h3>
+
+              <p>Bridging technology development and business
+                 objectives.</p>
+
+              <ul>
+                <li>Software engineering and development</li>
+                <li>Technology strategy</li>
+                <li>Technical feasibility assessments</li>
+                <li>Technical product planning</li>
+                <li>Technology commercialization</li>
+                <li>Early-stage venture advisory</li>
+              </ul>
+
+            </div>
+          </article>
+
+          <article class="wts-consulting-card">
+
+            {% if page.power_image and page.power_image != "" %}
+            <img src="{{ page.power_image | relative_url }}"
+                 alt="Electrical power systems infrastructure">
+            {% endif %}
+
+            <div class="wts-card-content">
+
+              <h3>Power Systems Consulting</h3>
+
+              <p>Engineering solutions for the evolving
+                 electrical energy landscape.</p>
+
+              <ul>
+                <li>Power system modeling and analysis</li>
+                <li>Distributed energy resources</li>
+                <li>Energy management and optimization</li>
+                <li>Grid modernization</li>
+                <li>Energy analytics</li>
+                <li>Distributed energy markets</li>
+              </ul>
+
+            </div>
+          </article>
+
+        </div>
+
+        {% if page.company_url and page.company_url != "" %}
+        <a class="wts-button"
+           href="{{ page.company_url | escape }}"
+           target="_blank"
+           rel="noopener noreferrer">
+          Explore Marsan &amp; Co. &rarr;
+        </a>
+        {% endif %}
+
+      </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS -->
+
+    {% assign testimonials = site.data.testimonials %}
+
+    {% if testimonials.size > 0 %}
+
+    <section class="wts-section">
+      <div class="wts-container">
+
+        <h2>What My Clients Say.</h2>
+
+        <div class="wts-testimonial-grid">
+
+          {% for client in testimonials %}
+
+          <article class="wts-testimonial">
+
+            <div class="wts-quote">&ldquo;</div>
+
+            <blockquote>
+              {{ client.quote | escape }}
+            </blockquote>
+
+            <div class="wts-client-name">
+              {{ client.name | escape }}
+            </div>
+
+            <div class="wts-client-title">
+              {{ client.position | escape }}
+              {% if client.company and client.company != "" %}
+                &middot; {{ client.company | escape }}
+              {% endif %}
+            </div>
+
+          </article>
+
+          {% endfor %}
+
+        </div>
+
+      </div>
+    </section>
+
+    {% endif %}
+
+    <!-- FAQ -->
+
+    <section class="wts-section wts-faq">
+      <div class="wts-container">
+
+        <h2>Clear Answers to Common Questions.</h2>
+
+        <p class="wts-description">
+          Learn more about consulting engagements,
+          project requirements, and how we can work together
+          to address your organization's challenges.
+        </p>
+
+        <a class="wts-button"
+           href="{{ '/faq/' | relative_url }}">
+          Explore FAQs &rarr;
+        </a>
+
+      </div>
+    </section>
+
+  </div>
+
+</main>
